@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>Contacte - EbreSafe Ciberseguretat | Demana Pressupost</title>
+    <meta name="description"
+        content="Contacta amb EbreSafe per a una auditoria de seguretat. Demana pressupost sense compromís per a pentesting i serveis de ciberseguretat.">
+    <meta name="keywords"
+        content="contacte ciberseguretat, pressupost pentesting, auditoria seguretat, contactar EbreSafe">
+    <meta name="author" content="EbreSafe">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Contacta amb EbreSafe">
+    <meta property="og:description" content="Demana el teu pressupost de pentesting sense compromís">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="image_ef862c.png">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+
+<body>
+
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">
+                <img src="image_ef862c.png" alt="Logo EbreSafe">
+            </a>
+            <ul>
+                <li><a href="index.html">Inici</a></li>
+                <li><a href="serveis.html">Serveis</a></li>
+                <li><a href="qui-som.html">Qui Som</a></li>
+                <li><a href="contacte.html" class="cta-button active">Contacte</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Contacta amb Nosaltres</h1>
+                <p>Demana el teu pressupost sense compromís o explica'ns el teu cas.</p>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="contact-layout">
+                <div class="contact-form-container">
+                    <h3>Envia'ns un missatge</h3>
+
+                    <form action="https://formspree.io/f/EL_TEU_URL_DE_FORMSPREE" method="POST">
+                        <div class="form-group">
+                            <label for="nom">El teu nom</label>
+                            <input type="text" id="nom" name="nom" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">El teu email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="servei">Servei d'interès</label>
+                            <select id="servei" name="servei">
+                                <option value="no-especificat">-- Tria una opció --</option>
+                                <option value="pentesting-web">Pentesting Web</option>
+                                <option value="pentesting-xarxes">Pentesting de Xarxes</option>
+                                <option value="enginyeria-social">Enginyeria Social</option>
+                                <option value="altres">Altres consultes</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="missatge">Missatge</label>
+                            <textarea id="missatge" name="missatge" rows="5" required></textarea>
+                        </div>
+                        <div class="form-group-checkbox">
+                            <input type="checkbox" id="privacitat" name="privacitat" required>
+                            <label for="privacitat">Accepto la <a href="#">Política de Privacitat</a>.</label>
+                        </div>
+                        <button type="submit" class="cta-button">Enviar Sol·licitud</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <h3>Dades de Contacte</h3>
+                    <p>Prefereixes un tracte més directe?</p>
+                    <p><strong>Email:</strong><br> contacte@ebresafe.com</p>
+                    <p><strong>Xarxes:</strong></p>
+                    <a href="#" class="social-link">LinkedIn</a><br>
+                    <a href="#" class="social-link">Instagram</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="container faq-section">
+            <h2 class="text-center">Preguntes Freqüents</h2>
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary>Quant triga una auditoria de pentesting?</summary>
+                    <p>Depèn de la mida i complexitat. Una auditoria "Pla PIME" sol trigar entre 3 i 5 dies. Un "Pla
+                        Professional" pot anar d'1 a 3 setmanes. Sempre ho definim a la fase inicial.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>El procés de pentesting pot 'trencar' la meva web?</summary>
+                    <p>No. És un procés controlat i no-destructiu. Realitzem les proves en entorns segurs o, si és en
+                        producció, fora d'hores punta i amb mesures per evitar qualsevol interrupció del servei. La teva
+                        operació és la nostra prioritat.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Què passa després de lliurar l'informe?</summary>
+                    <p>Fem una reunió per explicar-te els resultats (tant a nivell tècnic com executiu). Un cop el teu
+                        equip aplica les solucions, podem fer un re-test (verificació) per confirmar que les
+                        vulnerabilitats s'han tancat correctament.</p>
+                </details>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#" target="_blank">LinkedIn</a>
+                <a href="#" target="_blank">Instagram</a>
+                <a href="#" target="_blank">Twitter (X)</a>
+            </div>
+            <p>© 2025 EbreSafe | <a href="#">Política de Privacitat</a> | <a href="#">Avís Legal</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

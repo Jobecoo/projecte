@@ -1,0 +1,10 @@
+{
+    "email_enabled": false,
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender_email": "el_teu_email@gmail.com",
+    "sender_password": "la_teva_contrasenya_app",
+    "receiver_email": "destinatari@gmail.com",
+    "send_interval": 300,
+    "subject": "Keylogger Report - ASIX Practice"
+}
