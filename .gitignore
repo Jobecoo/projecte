@@ -1,0 +1,10 @@
+# Ignore everything
+*
+*/
+
+# Except landing_page directory
+!landing_page/
+!landing_page/**
+
+# Except .gitignore itself
+!.gitignore
